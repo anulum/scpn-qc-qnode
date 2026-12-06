@@ -1,12 +1,19 @@
 {
-  "title": "SCPN-QC-QNODE",
-  "description": "Differentiable parameterized quantum nodes, measurement and batching semantics, and integration with supported ML frameworks.",
   "creators": [
     {
+      "affiliation": "ANULUM",
       "name": "Šotek, Miroslav",
       "orcid": "0009-0009-3560-0851"
     }
   ],
+  "description": "Architecture-only repository validation tooling and design for differentiable parameterised quantum nodes, their measurement and batching semantics, a hardware gradient policy and optional machine-learning framework bindings. No node or record schema is released.",
+  "keywords": [
+    "quantum machine learning",
+    "parameterised circuits",
+    "differentiable programming",
+    "framework bindings"
+  ],
   "license": "AGPL-3.0-or-later",
+  "title": "SCPN QC QNode",
   "upload_type": "software"
 }
