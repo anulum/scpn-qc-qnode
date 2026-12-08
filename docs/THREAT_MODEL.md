@@ -23,11 +23,13 @@ Foundation qualification is in progress.
 ## Future domain inputs
 
 **Supplied data, with no authority.** The following inputs are treated strictly as supplied data:
+
 - parameters and batches;
 - framework objects;
 - gradient requests.
 
 They grant no authority to:
+
 - accept an invalid batch shape;
 - use a gradient method outside the hardware policy;
 - require a framework that is not installed.

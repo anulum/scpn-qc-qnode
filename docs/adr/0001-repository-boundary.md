@@ -17,6 +17,7 @@ Framework bridges are the largest and fastest-changing code in the workbench. Ke
 ## Decision
 
 **What SCPN QC QNode owns:**
+
 - quantum node;
 - measurement specification;
 - batch specification;
@@ -40,6 +41,7 @@ Framework bridges are the largest and fastest-changing code in the workbench. Ke
 **What it cannot qualify:** unimplemented schemas, checks or records.
 
 **Architectural consequences:**
+
 - Every framework binding is an optional extra.
 - Gradient methods on hardware follow an explicit policy.
 - A dependency between the group's repositories is a pinned local release (a wheel and its digest), never a sibling path or an editable install, and it points one way only.

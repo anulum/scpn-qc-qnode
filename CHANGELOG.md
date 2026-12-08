@@ -10,6 +10,8 @@ SCPN-QC-QNODE — repository foundation
 
 # Changelog
 
+<!-- towncrier release notes start -->
+
 ## [Unreleased] - 2026-12-02
 
 ### Added

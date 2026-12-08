@@ -18,8 +18,8 @@ from pathlib import Path
 
 MAX_BYTES = 2_097_152
 SELECTED_INPUTS = {
-    "mkdocs.yml": "196a562e4b9bac7a9e3a7a8f840e57b97e7ea80e31fc5d756d1902119cfd6bb0",
-    "tools/documentation_hooks.py": "0cd98a9f5f60396450023147116267b287a11b59e96cc0d88c369d9a80c2b166",
+    "mkdocs.yml": "09e10c077e2b84a62f7742681683527643c1b821d79ee896f600f41b5e14e291",
+    "tools/documentation_hooks.py": "0fdfccdb2a851190f0ada1adc1347c5345c0153eb7807702f054dd5a16781582",
     "CITATION.cff": "007cb11c7052de11ca289a51a6a0906e033a014e5149b1f02c78713c93c4f8ed",
     ".zenodo.json": "55870381223b4af0828ddce10b9b8db414316f08c6ed889b130953fc146d1aaf",
 }
@@ -31,6 +31,7 @@ ROOT_DOCUMENTS = frozenset(
         "CONTRIBUTING.md",
         "CONTRIBUTORS.md",
         "GOVERNANCE.md",
+        "MAINTAINERS.md",
         "NOTICE.md",
         "README.md",
         "ROADMAP.md",
@@ -66,6 +67,8 @@ API_MODULES = frozenset(
         "documentation_policy",
         "documentation_hooks",
         "check_repository_inventory",
+        "check_commit_subject",
+        "check_accessibility",
         "preflight",
         "preflight_checks",
         "command_runner",

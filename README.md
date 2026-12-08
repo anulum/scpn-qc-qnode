@@ -33,6 +33,7 @@ SCPN QC QNode is part of the **SCPN Quantum Computing Systems** group (SCPN-QUAN
 There is no evaluate or bind command, no registered record format, and no quantum node, framework binding or gradient policy.
 
 **What does not exist yet:**
+
 - a quantum node or its CI;
 - a framework binding;
 - a gradient policy record;
@@ -62,6 +63,7 @@ There is no evaluate or bind command, no registered record format, and no quantu
 **Downstream:** SCPN QC Learn imports it; machine-learning users on existing frameworks use its bindings.
 
 **Explicit non-claims and operating boundaries:**
+
 - Each framework is an optional extra; removing it gives the documented absence behaviour, not an import error deep in a run.
 - An invalid batch shape is refused.
 - On hardware, only gradient methods allowed by the policy are used.
@@ -70,6 +72,7 @@ There is no evaluate or bind command, no registered record format, and no quantu
 ## Current tooling
 
 Repository controls inspect:
+
 - metadata and source attribution;
 - workflows and dependency alignment;
 - native documentation and repository inventory;
@@ -92,6 +95,7 @@ None of the planned record schemas is registered or qualified by this foundation
 Read [Architecture](ARCHITECTURE.md), [support](SUPPORT.md), [security reporting](SECURITY.md) and [citation metadata](CITATION.cff).
 
 **Not claimed:**
+
 - a hosted service, released package or DOI;
 - a public CI status;
 - a quantum node, a framework binding or a gradient policy.
@@ -117,6 +121,7 @@ Source is licensed under [AGPL-3.0-or-later](LICENSE). A commercial licence is a
 </p>
 
 ## Text and data mining reservation
+
 The rightsholder, Miroslav Šotek (ANULUM), expressly reserves the use of the
 works in this repository for text and data mining, including the collection of
 this content for, and its use in, training, fine-tuning or evaluating machine
