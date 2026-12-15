@@ -21,8 +21,9 @@ from pathlib import Path
 from typing import TextIO, TypedDict, cast
 
 from bootstrap_native_tools import bootstrap_native_tools
+from foundation_facts import FACTS
 
-PROVENANCE_SHA256 = "0e2ba717e868e944850bad06057794cacabc6c6f98a75f57844a1267bc3ef735"
+PROVENANCE_SHA256 = FACTS.pin("dependency-provenance.json")
 MAX_INPUT_BYTES = 2_097_152
 
 
@@ -150,7 +151,7 @@ def validate_dependency_alignment(root: Path) -> DependencyReport:
     Notes
     -----
     The receipt is selected by a digest compiled into maintained source before
-    it is decoded. Its complete 120-package graph, active version constraints,
+    it is decoded. Its complete package graph, active version constraints,
     extras closure, licences and source-artifact lock membership were checked
     when selecting the source. Runtime compares every original METADATA byte.
     It also requires the selected interpreter and executable console
