@@ -24,7 +24,7 @@ LIFECYCLE = "public_repository"
 PUBLIC_REMOTE = "https://github.com/anulum/scpn-qc-qnode"
 PROFILE_SHA256 = "f453a70eae008c41f8d26a1f495ec3636f64739bcedb9caac0bdf8774300905c"
 STANDARD_SHA256 = "8421674a61444474447fad2f4d2bfc54dc5a1ea12ae988785e57dbcab385938c"
-LOCK_SHA256 = "7ac3cba555f7fd96435c2bc7792d0d8be93a1a27f96553d04ae67619014733f1"
+LOCK_SHA256 = "47af2b4169c1b7bb129e26f29f6f6eb372b02d1f33577ad398e1af633fe0162e"
 MAX_INPUT_BYTES = 1_048_576
 #: The five record schemas this repository plans to own and byte-host, in contract order.
 PLANNED_OWNED_SCHEMA_IDS = (
@@ -110,7 +110,7 @@ def repository_schema() -> dict[str, object]:
         "standard_sha256": {"const": STANDARD_SHA256},
     }
     python = {
-        "actual_version": {"const": "3.13.16"},
+        "actual_version": {"const": "3.13.18"},
         "design_baseline": {"const": "3.13"},
         "supported_range": {"const": ">=3.13.16,<3.14"},
         "development_lock_sha256": {"const": LOCK_SHA256},
@@ -169,7 +169,7 @@ def _selected_metadata() -> dict[str, object]:
             "standard_sha256": STANDARD_SHA256,
         },
         "tooling_python": {
-            "actual_version": "3.13.16",
+            "actual_version": "3.13.18",
             "design_baseline": "3.13",
             "supported_range": ">=3.13.16,<3.14",
             "development_lock_sha256": LOCK_SHA256,
@@ -233,7 +233,7 @@ def validate_repository_metadata(root: Path) -> Report:
     except ValueError:
         return Report((Issue("invocation", "invalid_root", 4),))
     reasons: list[Issue] = []
-    if sys.version_info != (3, 13, 16, "final", 0):
+    if sys.version_info != (3, 13, 18, "final", 0):
         reasons.append(Issue("tooling_python", "interpreter_not_selected", 3))
     schema = _read(root, "schemas/repository-domain.schema.json", 4)
     if isinstance(schema, Issue):
